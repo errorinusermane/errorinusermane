@@ -1,4 +1,4 @@
-# Susie Im · 임수지
+# Susie Im (임수지)
 
 **AX Engineer (AI Transformation Engineer)**
 
@@ -11,17 +11,17 @@ I'm an AX engineer who has worked as both planner and developer.
 On any task, I first decide why the work needs to be done, try methods that seem unrelated to my role, keep only what fits and document it so everyone can use it.
 Most recently I built Ppang with 2 months of planning and 1 day of AI-driven implementation, through to testnet transfers.
 
-[Email](mailto:susie.djqan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/susie-im-8b9050270) · [Deck (PDF)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Deck_SusieIm.pdf) · [Resume (EN)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Resume_SusieIm_EN.pdf) · [이력서 (KR)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Resume_SusieIm_KR.pdf)
+[Email](mailto:susie.djqan@gmail.com), [LinkedIn](https://www.linkedin.com/in/susie-im-8b9050270), [Deck (PDF)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Deck_SusieIm.pdf), [Resume (EN)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Resume_SusieIm_EN.pdf), [이력서 (KR)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Resume_SusieIm_KR.pdf)
 
 <img src="https://skillicons.dev/icons?i=java,spring,py,supabase,aws,docker,githubactions,solidity&perline=10" alt="Java, Spring, Python, Supabase, AWS, Docker, GitHub Actions, Solidity">
 
-Also: Node.js · Claude Code (rules, stop conditions, sub-agents) · Gemini CLI/API · Hugging Face · Hardhat (hackathon MVP stage) · Base Sepolia
+Also: Node.js, Claude Code (rules, stop conditions, sub-agents), Gemini CLI/API, Hugging Face, Hardhat (hackathon MVP stage), Base Sepolia
 
-**Key code contributions:** ProofIN — [smart contracts](https://github.com/ProofINer/proofin_contracts) (Solidity, Hardhat) and [backend](https://github.com/ProofINer/proofin_backend) (Node.js on AWS Lambda), both repos written by me. Mints a move-in condition record as an NFT.
+**Key code contributions:** ProofIN: [smart contracts](https://github.com/ProofINer/proofin_contracts) (Solidity, Hardhat) and [backend](https://github.com/ProofINer/proofin_backend) (Node.js on AWS Lambda), both repos written by me. Mints a move-in condition record as an NFT.
 
-## Now — Ppang
+## Now: Ppang
 
-**Cross-border group settlement app** · Solo, planning & development · Aug 2026–present
+**Cross-border group settlement app**, solo planning and development, Aug 2026 to present
 Problem: groups with mixed nationalities and currencies struggle to split shared costs. Ppang lets them settle in USDC (a dollar-pegged stablecoin) by entering only the total and the recipient.
 
 - Cut required input to two fields (total, recipient); kept the scope on settlement; moved to non-custodial (the app never holds user funds) after regulatory review
@@ -32,13 +32,13 @@ Problem: groups with mixed nationalities and currencies struggle to split shared
 
 Oldest first. Each project changed one thing about how I work.
 
-- **[Fundit](https://github.com/errorinusermane/fundit-dapp)** · 2025 · Team · my part: smart contracts, backend, app
+- **[Fundit](https://github.com/errorinusermane/fundit-dapp)**, 2025, Team, my part: smart contracts, backend, app
   No shared process; dev began before planning and the team's views of the service diverged → plan first, then build. Grand Prize, BNB Chain Ideathon.
-- **ProofIN** ([contracts](https://github.com/ProofINer/proofin_contracts) · [backend](https://github.com/ProofINer/proofin_backend) · MVP as FairStay: [backend](https://github.com/FairStayer/fairstay_mvp_backend)) · 2025–2026 · Team · my part: idea, smart contracts, backend, deployment
-  Reframed the problem as tenants' fear of losing deposits; re-aligned team goals, meetings 2–3 h → under 30 min each. Excellence Award, RISE 2025.
-- **[SyncMe](https://github.com/ECC-2025-SyncMe/syncme-backend)** · 2026 · Team · my part: sole planner, backend
+- **ProofIN** ([contracts](https://github.com/ProofINer/proofin_contracts), [backend](https://github.com/ProofINer/proofin_backend), MVP as FairStay: [backend](https://github.com/FairStayer/fairstay_mvp_backend)), 2025 to 2026, Team, my part: idea, smart contracts, backend, deployment
+  Reframed the problem as tenants' fear of losing deposits; re-aligned team goals, meetings 2 to 3 h → under 30 min each. Excellence Award, RISE 2025.
+- **[SyncMe](https://github.com/ECC-2025-SyncMe/syncme-backend)**, 2026, Team, my part: sole planner, backend
   Intent wasn't shared and dev lagged → one shared context doc from then on.
-- **Automation system** · 2026 · Personal
+- **Automation system**, 2026, Personal
   A backtest look-ahead bug caused live losses → added a pre-deployment validation step, dry-run mode and OIDC deploys.
 
 Ppang uses all four: plan first, a reframed problem, one context doc, validation before deployment.
@@ -48,34 +48,34 @@ Ppang uses all four: plan first, a reframed problem, one context doc, validation
 
 <br>
 
-**AX 엔지니어 · 목적을 명확하게, 방법은 과감하게.**
+**AX 엔지니어: 목적을 명확하게, 방법은 과감하게.**
 
 기획과 개발을 모두 맡아 본 AX 엔지니어입니다.
 어떤 업무를 진행할 때, 이 일을 왜 해야 하는지 먼저 정하고, 내 직무와 관련이 없다고 생각되는 다양한 방식까지 직접 사용해 본 뒤 적절한 것만 골라 모두가 사용할 수 있게 문서로 남깁니다.
 최근 정산 앱 Ppang을 기획 2개월, 개발 AI로 하루 만에 테스트넷 이체까지 완성했습니다.
 
-**기술** Node.js · Java Spring · Python · Supabase · AWS · Docker · GitHub Actions(OIDC) · Solidity·Hardhat(해커톤 MVP 단계) · Base Sepolia · Claude Code(규칙 파일·중단 조건·서브 에이전트 검수) · Gemini CLI/API · Hugging Face
+**기술** Node.js, Java Spring, Python, Supabase, AWS, Docker, GitHub Actions(OIDC), Solidity, Hardhat(해커톤 MVP 단계), Base Sepolia, Claude Code(규칙 파일, 중단 조건, 서브 에이전트 검수), Gemini CLI/API, Hugging Face
 
-**주요 기여 코드:** ProofIN — [스마트컨트랙트](https://github.com/ProofINer/proofin_contracts)(Solidity·Hardhat), [백엔드](https://github.com/ProofINer/proofin_backend)(Node.js·AWS Lambda). 두 저장소 모두 직접 작성했고, 입주 때 집 상태 기록을 NFT로 민팅합니다.
+**주요 기여 코드:** ProofIN: [스마트컨트랙트](https://github.com/ProofINer/proofin_contracts)(Solidity, Hardhat), [백엔드](https://github.com/ProofINer/proofin_backend)(Node.js, AWS Lambda). 두 저장소 모두 직접 작성했고, 입주 때 집 상태 기록을 NFT로 민팅합니다.
 
-### 현재 — Ppang
+### 현재: Ppang
 
-**다국적 그룹 정산 앱** · 기획·개발 1인 · 2026.08–현재
-문제: 국적·통화가 다른 그룹은 함께 쓴 돈을 나누기 어렵습니다. Ppang은 금액과 받는 사람만 입력해 USDC(달러 연동 스테이블코인)로 나눠 냅니다.
+**다국적 그룹 정산 앱**, 기획과 개발 1인, 2026.08~현재
+문제: 국적과 통화가 다른 그룹은 함께 쓴 돈을 나누기 어렵습니다. Ppang은 금액과 받는 사람만 입력해 USDC(달러 연동 스테이블코인)로 나눠 냅니다.
 
-- 필요한 입력을 '전체 금액·받는 사람' 2개로 축소, 정산 범위 유지, 규제 검토 후 수탁 → 비수탁 구조(앱이 사용자 돈을 맡지 않음)로 전환
-- spec·개발 이관 문서(결정 기록 35건) 작성은 직접, 구현은 개발 AI 실행 1일 → 실행 종료 시점 자동 테스트 282개 통과, Base Sepolia 테스트넷(실제 돈이 오가지 않는 시험망) 이체 검증
+- 필요한 입력을 '전체 금액, 받는 사람' 2개로 축소, 정산 범위 유지, 규제 검토 후 수탁 → 비수탁 구조(앱이 사용자 돈을 맡지 않음)로 전환
+- spec과 개발 이관 문서(결정 기록 35건) 작성은 직접, 구현은 개발 AI 실행 1일 → 실행 종료 시점 자동 테스트 282개 통과, Base Sepolia 테스트넷(실제 돈이 오가지 않는 시험망) 이체 검증
 - 구현과 분리된 별도 검토 에이전트를 두어 로그 지갑 주소 노출 등 배포 전 위반 2건 발견, 배포 전 수정
 
 ### 방식이 만들어진 과정
 
-- **[Fundit](https://github.com/errorinusermane/fundit-dapp)** · 2025 · 팀 · 담당: 스마트컨트랙트·백엔드·앱
+- **[Fundit](https://github.com/errorinusermane/fundit-dapp)**, 2025, 팀, 담당: 스마트컨트랙트, 백엔드, 앱
   협업 체계 없이 기획 전 개발이 먼저 진행돼 팀의 서비스 이해가 갈림 → 기획 확정 후 개발로 순서 변경. BNB Chain 아이디어톤 대상
-- **ProofIN** ([컨트랙트](https://github.com/ProofINer/proofin_contracts) · [백엔드](https://github.com/ProofINer/proofin_backend) · MVP 이름 FairStay: [백엔드](https://github.com/FairStayer/fairstay_mvp_backend)) · 2025–2026 · 팀 · 담당: 아이디어·컨트랙트·백엔드·배포
+- **ProofIN** ([컨트랙트](https://github.com/ProofINer/proofin_contracts), [백엔드](https://github.com/ProofINer/proofin_backend), MVP 이름 FairStay: [백엔드](https://github.com/FairStayer/fairstay_mvp_backend)), 2025~2026, 팀, 담당: 아이디어, 컨트랙트, 백엔드, 배포
   문제를 '보증금이 깎일까 봐 불안함'으로 재정의, 팀 목표 재정렬 후 회의 1회 2~3시간 → 30분 이내. RISE 2025 우수상
-- **[SyncMe](https://github.com/ECC-2025-SyncMe/syncme-backend)** · 2026 · 팀 · 담당: 기획 단독·백엔드
+- **[SyncMe](https://github.com/ECC-2025-SyncMe/syncme-backend)**, 2026, 팀, 담당: 기획 단독, 백엔드
   기획 의도 미공유로 개발 지연 → 이후 맥락을 담은 단일 문서로 공유
-- **자동화 시스템** · 2026 · 개인
+- **자동화 시스템**, 2026, 개인
   백테스트 미래 데이터 참조로 실거래 손실 → 배포 전 검증 단계, 모의 실행(DRY_RUN), OIDC 배포 도입
 
 Ppang에는 위 네 가지를 모두 적용했습니다: 기획 먼저, 문제 재정의, 단일 문서, 배포 전 검증.

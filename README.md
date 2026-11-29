@@ -7,9 +7,9 @@
   <img alt="Clear purpose, bold methods." src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2400&color=2E4A7D&vCenter=true&width=420&lines=Clear+purpose%2C+bold+methods.&repeat=false">
 </picture>
 
-I'm an AX engineer who has worked as both planner and developer: I define the problem, write the spec, and build it with AI coding agents.
-I start by defining why the work matters, try methods from outside my role, keep what fits and document it for the next person.
-Most recently I built Ppang: 2 months of planning, then 1 day of AI-driven implementation.
+I'm an AX engineer who has worked as both planner and developer.
+On any task, I first decide why the work needs to be done, try methods that seem unrelated to my role, keep only what fits and document it so everyone can use it.
+Most recently I built Ppang with 2 months of planning and 1 day of AI-driven implementation, through to testnet transfers.
 
 [Email](mailto:susie.djqan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/susie-im-8b9050270) · [Deck (PDF)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Deck_SusieIm.pdf) · [Resume (EN)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Resume_SusieIm_EN.pdf) · [이력서 (KR)](https://github.com/errorinusermane/errorinusermane/blob/main/docs/Resume_SusieIm_KR.pdf)
 
@@ -17,7 +17,7 @@ Most recently I built Ppang: 2 months of planning, then 1 day of AI-driven imple
 
 Also: Node.js · Claude Code (rules, stop conditions, sub-agents) · Gemini CLI/API · Hugging Face · Hardhat (hackathon MVP stage) · Base Sepolia
 
-**Public code to start with:** ProofIN — [smart contracts](https://github.com/ProofINer/proofin_contracts) (Solidity, Hardhat) and [backend](https://github.com/ProofINer/proofin_backend) (Node.js on AWS Lambda), both repos written by me. Mints a move-in condition record as an NFT.
+**Key code contributions:** ProofIN — [smart contracts](https://github.com/ProofINer/proofin_contracts) (Solidity, Hardhat) and [backend](https://github.com/ProofINer/proofin_backend) (Node.js on AWS Lambda), both repos written by me. Mints a move-in condition record as an NFT.
 
 ## Now — Ppang
 
@@ -48,15 +48,15 @@ Ppang uses all four: plan first, a reframed problem, one context doc, validation
 
 <br>
 
-**AX 엔지니어 · 목적은 분명하게, 방법은 과감하게.**
+**AX 엔지니어 · 목적을 명확하게, 방법은 과감하게.**
 
-기획과 개발을 모두 맡아 본 AX 엔지니어 임수지입니다.
-일을 왜 하는지 먼저 정하고, 내 직무가 아닌 방식까지 직접 써 본 뒤 맞는 것만 골라 문서로 남깁니다.
-최근 정산 앱 Ppang을 2개월 기획한 뒤, 개발 AI로 하루 만에 구현해 테스트넷 이체까지 확인했습니다.
+기획과 개발을 모두 맡아 본 AX 엔지니어입니다.
+어떤 업무를 진행할 때, 이 일을 왜 해야 하는지 먼저 정하고, 내 직무와 관련이 없다고 생각되는 다양한 방식까지 직접 사용해 본 뒤 적절한 것만 골라 모두가 사용할 수 있게 문서로 남깁니다.
+최근 정산 앱 Ppang을 기획 2개월, 개발 AI로 하루 만에 테스트넷 이체까지 완성했습니다.
 
 **기술** Node.js · Java Spring · Python · Supabase · AWS · Docker · GitHub Actions(OIDC) · Solidity·Hardhat(해커톤 MVP 단계) · Base Sepolia · Claude Code(규칙 파일·중단 조건·서브 에이전트 검수) · Gemini CLI/API · Hugging Face
 
-**먼저 볼 코드:** ProofIN — [스마트컨트랙트](https://github.com/ProofINer/proofin_contracts)(Solidity·Hardhat), [백엔드](https://github.com/ProofINer/proofin_backend)(Node.js·AWS Lambda). 두 저장소 모두 직접 작성했고, 입주 때 집 상태 기록을 NFT로 민팅합니다.
+**주요 기여 코드:** ProofIN — [스마트컨트랙트](https://github.com/ProofINer/proofin_contracts)(Solidity·Hardhat), [백엔드](https://github.com/ProofINer/proofin_backend)(Node.js·AWS Lambda). 두 저장소 모두 직접 작성했고, 입주 때 집 상태 기록을 NFT로 민팅합니다.
 
 ### 현재 — Ppang
 
